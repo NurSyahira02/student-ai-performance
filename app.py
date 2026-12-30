@@ -27,12 +27,12 @@ st.markdown(
 st.sidebar.header("Filter Data")
 st.sidebar.caption("Leave filters empty to view the full dataset.")
 
-programs = sorted(df["academic_program"].unique())
+programs = sorted(df["academic_program"].dropna().astype(str).unique())
 selected_programs = st.sidebar.multiselect(
     "Academic Program", options=programs, default=[], placeholder="All programs"
 )
 
-genders = sorted(df["gender"].unique())
+genders = sorted(df["gender"].dropna().astype(str).unique())
 selected_genders = st.sidebar.multiselect(
     "Gender", options=genders, default=[], placeholder="All genders"
 )
