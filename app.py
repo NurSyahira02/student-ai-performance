@@ -25,28 +25,31 @@ st.markdown(
 
 # --- Sidebar Filters ---
 st.sidebar.header("Filter Data")
+st.sidebar.caption("Leave filters empty to view the full dataset.")
 
 programs = sorted(df["academic_program"].unique())
 selected_programs = st.sidebar.multiselect(
-    "Academic Program", options=programs, default=programs
+    "Academic Program", options=programs, default=[], placeholder="All programs"
 )
 
 genders = sorted(df["gender"].unique())
 selected_genders = st.sidebar.multiselect(
-    "Gender", options=genders, default=genders
+    "Gender", options=genders, default=[], placeholder="All genders"
 )
 
 tiers = ["Low", "Moderate", "High"]
 selected_tiers = st.sidebar.multiselect(
-    "Pass Rate Tier", options=tiers, default=tiers
+    "Pass Rate Tier", options=tiers, default=[], placeholder="All tiers"
 )
 
-# Apply filters
-filtered_df = df[
-    (df["academic_program"].isin(selected_programs)) &
-    (df["gender"].isin(selected_genders)) &
-    (df["pass_rate_tier"].isin(selected_tiers))
-]
+# Apply filters (empty selection = show all)
+filtered_df = df.copy()
+if selected_programs:
+    filtered_df = filtered_df[filtered_df["academic_program"].isin(selected_programs)]
+if selected_genders:
+    filtered_df = filtered_df[filtered_df["gender"].isin(selected_genders)]
+if selected_tiers:
+    filtered_df = filtered_df[filtered_df["pass_rate_tier"].isin(selected_tiers)]
 
 st.sidebar.markdown("---")
 st.sidebar.caption(f"Showing **{len(filtered_df)}** of **{len(df)}** students.")
@@ -59,13 +62,251 @@ tab1, tab2, tab3 = st.tabs([
 ])
 
 with tab1:
-    st.subheader("Overview & Key Metrics")
-    st.info("We will add your KPI cards and program distribution chart here in Step 3.")
+    st.subheader("Overview & Key Performance Indicators")
+    st.caption("High-level summary of the filtered student cohort and program representation.")
+
+    # Guard in case user unchecks all filters
+    if filtered_df.empty:
+        st.warning("No data matches the current filters. Please select at least one option in the sidebar.")
+    else:
+        # --- KPI Cards ---
+        col1, col2, col3, col4 = st.columns(4)
+        with col1:
+            st.metric("Total Students", f"{len(filtered_df):,}")
+        with col2:
+            st.metric("Average GPA", f"{filtered_df['cumulative_gpa_papa'].mean():.2f}")
+        with col3:
+            st.metric("Avg AI Tools Used", f"{filtered_df['n_ai_tools'].mean():.1f}")
+        with col4:
+            st.metric("Avg Credit Pass Rate", f"{filtered_df['credit_pass_rate'].mean():.1f}%")
+
+        st.markdown("---")
+
+        # --- Charts Row ---
+        chart_col1, chart_col2 = st.columns([2, 1])
+
+        with chart_col1:
+            prog_counts = (
+                filtered_df["academic_program"]
+                .value_counts()
+                .reset_index()
+            )
+            prog_counts.columns = ["academic_program", "student_count"]
+
+            fig_prog = px.bar(
+                prog_counts,
+                x="student_count",
+                y="academic_program",
+                orientation="h",
+                title="Student Count by Academic Program",
+                labels={
+                    "student_count": "Number of Students",
+                    "academic_program": "Academic Program"
+                },
+                color="student_count",
+                color_continuous_scale="Blues"
+            )
+            fig_prog.update_layout(
+                yaxis={"categoryorder": "total ascending"},
+                coloraxis_showscale=False,
+                height=420
+            )
+            st.plotly_chart(fig_prog, use_container_width=True)
+
+        with chart_col2:
+            tier_counts = (
+                filtered_df["pass_rate_tier"]
+                .value_counts()
+                .reindex(["High", "Moderate", "Low"], fill_value=0)
+                .reset_index()
+            )
+            tier_counts.columns = ["pass_rate_tier", "student_count"]
+
+            fig_tier = px.pie(
+                tier_counts,
+                names="pass_rate_tier",
+                values="student_count",
+                title="Students by Pass Rate Tier",
+                hole=0.45,
+                color="pass_rate_tier",
+                color_discrete_map={
+                    "High": "#2E7D32",
+                    "Moderate": "#F9A825",
+                    "Low": "#C62828"
+                }
+            )
+            fig_tier.update_traces(textposition="inside", textinfo="percent+label")
+            fig_tier.update_layout(showlegend=False, height=420)
+            st.plotly_chart(fig_tier, use_container_width=True)
+
+        # --- Hidden Raw Data Preview (per lecturer feedback) ---
+        with st.expander("View Filtered Dataset"):
+            st.dataframe(filtered_df, use_container_width=True)
 
 with tab2:
     st.subheader("AI Usage, Procrastination & GPA")
-    st.info("We will add your behavioral scatter/box plots here in Step 4.")
+    st.caption("Explore how student AI adoption and procrastination habits relate to individual academic performance.")
+
+    if filtered_df.empty:
+        st.warning("No data matches the current filters. Please select at least one option in the sidebar.")
+    else:
+        # --- Top Row: Scatter Plot & AI Frequency Box Plot ---
+        col_left, col_right = st.columns(2)
+
+        with col_left:
+            fig_scatter = px.scatter(
+                filtered_df,
+                x="ai_use_score",
+                y="cumulative_gpa_papa",
+                color="pass_rate_tier",
+                hover_data=["academic_program", "gender", "n_ai_tools", "procrastination_frequency"],
+                title="AI Usage Score vs. Cumulative GPA",
+                labels={
+                    "ai_use_score": "AI Usage Score",
+                    "cumulative_gpa_papa": "Cumulative GPA",
+                    "pass_rate_tier": "Pass Rate Tier"
+                },
+                color_discrete_map={
+                    "High": "#2E7D32",
+                    "Moderate": "#F9A825",
+                    "Low": "#C62828"
+                },
+                opacity=0.75
+            )
+            fig_scatter.update_layout(height=420)
+            st.plotly_chart(fig_scatter, use_container_width=True)
+
+        with col_right:
+            fig_ai_box = px.box(
+                filtered_df,
+                x="ai_use_frequency_for_study",
+                y="cumulative_gpa_papa",
+                color="ai_use_frequency_for_study",
+                title="GPA Distribution by AI Study Frequency",
+                labels={
+                    "ai_use_frequency_for_study": "AI Use Frequency for Study",
+                    "cumulative_gpa_papa": "Cumulative GPA"
+                }
+            )
+            fig_ai_box.update_layout(showlegend=False, height=420)
+            st.plotly_chart(fig_ai_box, use_container_width=True)
+
+        st.markdown("---")
+
+        # --- Bottom Row: Procrastination vs GPA Box Plot ---
+        fig_proc_box = px.box(
+            filtered_df,
+            x="procrastination_frequency",
+            y="cumulative_gpa_papa",
+            color="procrastination_frequency",
+            title="GPA Distribution by Procrastination Frequency",
+            labels={
+                "procrastination_frequency": "Procrastination Frequency",
+                "cumulative_gpa_papa": "Cumulative GPA"
+            }
+        )
+        fig_proc_box.update_layout(showlegend=False, height=400)
+        st.plotly_chart(fig_proc_box, use_container_width=True)
 
 with tab3:
-    st.subheader("Program Benchmarks & Correlations")
-    st.info("We will add your correlation heatmap and tier charts here in Step 5.")
+    st.subheader("Institutional Benchmarks & Correlations")
+    st.caption("Compare program-level pass and evaluation rates, and inspect correlations across numeric variables.")
+
+    if filtered_df.empty:
+        st.warning("No data matches the current filters. Please select at least one option in the sidebar.")
+    else:
+        col_left, col_right = st.columns(2)
+
+        # --- Left Chart: Program Benchmarks (Pass Rate vs Evaluation Rate) ---
+        with col_left:
+            prog_summary = (
+                filtered_df.groupby(["academic_program", "pass_rate_tier"], as_index=False)
+                .agg(
+                    avg_gpa=("cumulative_gpa_papa", "mean"),
+                    credit_pass_rate=("credit_pass_rate", "mean"),
+                    evaluation_rate=("evaluation_rate", "mean"),
+                    student_count=("cumulative_gpa_papa", "count")
+                )
+            )
+
+            fig_bench = px.scatter(
+                prog_summary,
+                x="evaluation_rate",
+                y="credit_pass_rate",
+                size="student_count",
+                color="pass_rate_tier",
+                hover_name="academic_program",
+                hover_data={"avg_gpa": ":.2f", "student_count": True, "pass_rate_tier": True},
+                title="Credit Pass Rate vs. Evaluation Rate by Program",
+                labels={
+                    "evaluation_rate": "Evaluation Rate (%)",
+                    "credit_pass_rate": "Credit Pass Rate (%)",
+                    "pass_rate_tier": "Pass Rate Tier",
+                    "student_count": "Students"
+                },
+                color_discrete_map={
+                    "High": "#2E7D32",
+                    "Moderate": "#F9A825",
+                    "Low": "#C62828"
+                }
+            )
+            fig_bench.update_layout(height=420)
+            st.plotly_chart(fig_bench, use_container_width=True)
+
+        # --- Right Chart: Correlation Heatmap ---
+        with col_right:
+            num_cols = [
+                "n_ai_tools",
+                "ai_use_score",
+                "procrastination_score",
+                "cumulative_gpa_papa",
+                "credit_pass_rate",
+                "evaluation_rate"
+            ]
+            corr_matrix = filtered_df[num_cols].corr().round(2)
+
+            fig_corr = px.imshow(
+                corr_matrix,
+                text_auto=True,
+                color_continuous_scale="RdBu_r",
+                zmin=-1,
+                zmax=1,
+                title="Correlation Matrix (Numeric Metrics)",
+                aspect="auto"
+            )
+            fig_corr.update_layout(height=420)
+            st.plotly_chart(fig_corr, use_container_width=True)
+
+        st.markdown("---")
+
+        # --- Bottom Row: Average GPA by Pass Rate Tier ---
+        tier_gpa = (
+            filtered_df.groupby("pass_rate_tier", as_index=False)["cumulative_gpa_papa"]
+            .mean()
+        )
+        tier_gpa["pass_rate_tier"] = pd.Categorical(
+            tier_gpa["pass_rate_tier"],
+            categories=["Low", "Moderate", "High"],
+            ordered=True
+        )
+        tier_gpa = tier_gpa.sort_values("pass_rate_tier")
+
+        fig_tier_gpa = px.bar(
+            tier_gpa,
+            x="pass_rate_tier",
+            y="cumulative_gpa_papa",
+            color="pass_rate_tier",
+            text_auto=".2f",
+            title="Average Student GPA by Program Pass Rate Tier",
+            labels={
+                "pass_rate_tier": "Pass Rate Tier",
+                "cumulative_gpa_papa": "Average GPA"
+            },
+            color_discrete_map={
+                "High": "#2E7D32",
+                "Moderate": "#F9A825",
+                "Low": "#C62828"
+            }
+        )
+        fig_tier_gpa.update_layout(showlegend=False, height=380)
+        st.plotly_chart(fig_tier_gpa, use_container_width=True)
