@@ -1,0 +1,993 @@
+gender,academic_program,current_program_semester,cumulative_gpa_papa,procrastination_frequency,procrastination_score,n_ai_tools,ai_use_frequency_for_study,ai_use_score,credit_pass_rate,pass_rate_tier,evaluation_rate,eval_rate_tier
+Male,Industrial Engineering,9,3.3,Occasionally,2,5,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Computer Science,5,4.4,Occasionally,2,4,Almost always,3,72.6,Moderate,83.58,Low
+Male,Computer Science,7,4,Almost always,3,4,Always,4,72.6,Moderate,83.58,Low
+Female,Industrial Engineering,8,4.3,Rarely,1,7,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Statistics,3,4,Almost always,3,4,Almost always,3,78.53,Moderate,86.89,Moderate
+Male,Electronic Engineering,7,4,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,7,4.3,Rarely,1,3,Occasionally,2,59.84,Low,79.36,Low
+Male,Mathematics,9,4.3,Occasionally,2,4,Almost always,3,71.94,Low,84.66,Low
+Female,Chemical Engineering,7,3.6,Occasionally,2,2,Occasionally,2,66.36,Low,82.05,Low
+Male,Industrial Engineering,6,4.1,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,5,4.4,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Physical Engineering,7,4.6,Rarely,1,1,Rarely,1,69.68,Low,82.49,Low
+Male,Electronic Engineering,11,4.4,Occasionally,2,1,Always,4,79.1,Moderate,87.57,Moderate
+Female,Physical Engineering,8,3.9,Occasionally,2,1,Rarely,1,69.68,Low,82.49,Low
+Male,Physical Engineering,5,4.1,Almost always,3,6,Almost always,3,69.68,Low,82.49,Low
+Male,Computer Science,3,4.3,Almost always,3,3,Almost always,3,72.6,Moderate,83.58,Low
+Male,Computer Science,5,3.6,Occasionally,2,5,Almost always,3,72.6,Moderate,83.58,Low
+Female,Physical Engineering,7,3.6,Almost always,3,2,Always,4,69.68,Low,82.49,Low
+Female,Computer Science,6,3.5,Occasionally,2,2,Always,4,72.6,Moderate,83.58,Low
+Female,Computer Science,3,4,Almost always,3,3,Almost always,3,72.6,Moderate,83.58,Low
+Male,Computer Science,4,3.7,Occasionally,2,3,Occasionally,2,72.6,Moderate,83.58,Low
+Male,Physical Engineering,9,3.8,Occasionally,2,0,Never,0,69.68,Low,82.49,Low
+Male,Computer Science,3,4.3,Almost always,3,6,Almost always,3,72.6,Moderate,83.58,Low
+Female,Computer Science,6,4.2,Occasionally,2,3,Almost always,3,72.6,Moderate,83.58,Low
+Female,Civil Engineering,5,4,Occasionally,2,3,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Physical Engineering,10,4,Always,4,3,Always,4,69.68,Low,82.49,Low
+Male,Civil Engineering,11,3.9,Always,4,1,Rarely,1,72.65,Moderate,85.77,Moderate
+Male,Electrical Engineering,10,3.8,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Computer Science,4,4.2,Occasionally,2,1,Rarely,1,72.6,Moderate,83.58,Low
+Male,Computer Science,3,4.6,Always,4,6,Almost always,3,72.6,Moderate,83.58,Low
+Male,Chemical Engineering,3,3.9,Occasionally,2,1,Always,4,66.36,Low,82.05,Low
+Female,Industrial Engineering,11,4.1,Always,4,4,Always,4,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,9,3.2,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,2,4.2,Occasionally,2,3,Occasionally,2,59.84,Low,79.36,Low
+Female,Electronic Engineering,8,4.2,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,7,3.7,Almost always,3,3,Always,4,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,3,4.1,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Computer Science,4,3.6,Occasionally,2,4,Occasionally,2,72.6,Moderate,83.58,Low
+Male,Industrial Engineering,7,4.4,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Chemical Engineering,10,3.8,Almost always,3,3,Occasionally,2,66.36,Low,82.05,Low
+Male,Architecture,10,4.3,Occasionally,2,4,Almost always,3,85.74,High,87.69,High
+Female,Mathematics,4,3.4,Occasionally,2,2,Rarely,1,71.94,Low,84.66,Low
+Female,Mathematics,7,4,Occasionally,2,2,Rarely,1,71.94,Low,84.66,Low
+Female,Mathematics,3,3.9,Occasionally,2,2,Occasionally,2,71.94,Low,84.66,Low
+Male,Mathematics,6,3.3,Almost always,3,1,Occasionally,2,71.94,Low,84.66,Low
+Male,Mathematics,4,4.5,Occasionally,2,2,Always,4,71.94,Low,84.66,Low
+Male,Business Administration,6,4.1,Always,4,5,Always,4,59.84,Low,79.36,Low
+Male,Physical Engineering,10,4.4,Rarely,1,3,Rarely,1,69.68,Low,82.49,Low
+Male,Industrial Engineering,3,3.7,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Physical Engineering,7,3.7,Always,4,3,Almost always,3,69.68,Low,82.49,Low
+Female,Industrial Engineering,7,3.9,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Physical Engineering,4,3.9,Occasionally,2,5,Always,4,69.68,Low,82.49,Low
+Male,Civil Engineering,9,3.8,Almost always,3,2,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Electronic Engineering,10,3.7,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Physical Engineering,5,4.3,Occasionally,2,2,Occasionally,2,69.68,Low,82.49,Low
+Female,Industrial Engineering,8,3.5,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,10,3.9,Occasionally,2,2,Almost always,3,59.84,Low,79.36,Low
+Male,Computer Science,7,3.7,Occasionally,2,6,Almost always,3,72.6,Moderate,83.58,Low
+Male,Physical Engineering,6,3.9,Rarely,1,4,Occasionally,2,69.68,Low,82.49,Low
+Male,Industrial Engineering,10,3.9,Almost always,3,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,7,4.5,Rarely,1,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Mathematics,7,4.4,Almost always,3,2,Occasionally,2,71.94,Low,84.66,Low
+Male,Chemical Engineering,5,4.2,Occasionally,2,3,Occasionally,2,66.36,Low,82.05,Low
+Male,Physical Engineering,5,4.3,Always,4,11,Almost always,3,69.68,Low,82.49,Low
+Female,Chemical Engineering,5,4.6,Almost always,3,2,Almost always,3,66.36,Low,82.05,Low
+Male,Physical Engineering,9,4.2,Occasionally,2,4,Occasionally,2,69.68,Low,82.49,Low
+Male,Physical Engineering,10,3.9,Always,4,3,Almost always,3,69.68,Low,82.49,Low
+Male,Computer Science,2,4.3,Rarely,1,3,Almost always,3,72.6,Moderate,83.58,Low
+Male,Physical Engineering,3,3.9,Occasionally,2,3,Rarely,1,69.68,Low,82.49,Low
+Male,Chemical Engineering,5,4.3,Occasionally,2,2,Almost always,3,66.36,Low,82.05,Low
+Male,Physical Engineering,4,4.3,Always,4,2,Occasionally,2,69.68,Low,82.49,Low
+Male,Physical Engineering,8,3.5,Occasionally,2,2,Almost always,3,69.68,Low,82.49,Low
+Male,Electronic Engineering,3,4.1,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,6,3.3,Occasionally,2,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,10,3.8,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,7,4.6,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,8,4.1,Almost always,3,2,Almost always,3,59.84,Low,79.36,Low
+Female,IT Systems Administration,3,4.3,Almost always,3,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,3,4.3,Rarely,1,2,Occasionally,2,72.65,Moderate,85.77,Moderate
+Female,Civil Engineering,4,4,Almost always,3,1,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,7,4,Almost always,3,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Electronic Engineering,7,3.6,Almost always,3,3,Always,4,79.1,Moderate,87.57,Moderate
+Female,Civil Engineering,11,3.8,Occasionally,2,1,Rarely,1,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,2,3.6,Occasionally,2,4,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Chemical Engineering,5,3.4,Occasionally,2,1,Occasionally,2,66.36,Low,82.05,Low
+Female,Chemical Engineering,4,3.7,Occasionally,2,4,Almost always,3,66.36,Low,82.05,Low
+Male,Statistics,3,3.5,Almost always,3,2,Almost always,3,78.53,Moderate,86.89,Moderate
+Male,Electrical Engineering,5,3.8,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Chemical Engineering,4,3.3,Always,4,0,Never,0,66.36,Low,82.05,Low
+Male,Electronic Engineering,5,4.3,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,3,3.2,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,5,3.9,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,3,4.1,Almost always,3,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Cultural and Communicative Management,7,3.6,Almost always,3,3,Occasionally,2,80.16,High,83.99,Low
+Male,Electronic Engineering,5,4.3,Almost always,3,3,Always,4,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,5,3.9,Almost always,3,4,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Electronic Engineering,5,4,Occasionally,2,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,6,3.9,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Chemical Engineering,5,4.8,Occasionally,2,3,Almost always,3,66.36,Low,82.05,Low
+Female,Chemical Engineering,5,4.1,Always,4,4,Occasionally,2,66.36,Low,82.05,Low
+Male,IT Systems Administration,7,3.7,Occasionally,2,3,Always,4,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,3,4.5,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,6,3.7,Occasionally,2,1,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,3.8,Almost always,3,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Female,Physical Engineering,4,4.2,Almost always,3,3,Almost always,3,69.68,Low,82.49,Low
+Female,IT Systems Administration,7,3.8,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,3,4,Almost always,3,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Chemical Engineering,5,3.7,Always,4,2,Always,4,66.36,Low,82.05,Low
+Female,Electrical Engineering,4,3.8,Occasionally,2,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,9,3.9,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,9,3.5,Rarely,1,4,Always,4,59.84,Low,79.36,Low
+Female,Industrial Engineering,3,3.9,Rarely,1,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,5,4,Almost always,3,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,6,3.9,Rarely,1,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Electronic Engineering,5,3.6,Almost always,3,2,Rarely,1,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,5,4.4,Occasionally,2,1,Occasionally,2,72.65,Moderate,85.77,Moderate
+Female,Chemical Engineering,7,4.3,Occasionally,2,3,Always,4,66.36,Low,82.05,Low
+Female,Chemical Engineering,4,4.3,Occasionally,2,4,Occasionally,2,66.36,Low,82.05,Low
+Female,Electronic Engineering,11,4.2,Almost always,3,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,3,3.6,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Civil Engineering,3,4,Almost always,3,1,Occasionally,2,72.65,Moderate,85.77,Moderate
+Female,Civil Engineering,4,3.8,Almost always,3,2,Always,4,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,6,3.8,Occasionally,2,0,Rarely,1,72.65,Moderate,85.77,Moderate
+Male,Mathematics,5,3.8,Almost always,3,1,Almost always,3,71.94,Low,84.66,Low
+Female,Civil Engineering,4,4.1,Occasionally,2,2,Always,4,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,3.8,Almost always,3,2,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,8,3.8,Almost always,3,2,Occasionally,2,72.65,Moderate,85.77,Moderate
+Female,Civil Engineering,5,4,Occasionally,2,3,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,5,4,Almost always,3,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,3.8,Occasionally,2,1,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,3.8,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,4.6,Rarely,1,4,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,8,3.3,Almost always,3,2,Always,4,72.65,Moderate,85.77,Moderate
+Female,Civil Engineering,4,4.1,Almost always,3,1,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,3.9,Almost always,3,5,Always,4,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,1,3.3,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Female,Civil Engineering,4,4.6,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,7,3.1,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Industrial Engineering,4,4.2,Rarely,1,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Electronic Engineering,3,4.1,Rarely,1,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,5,3.9,Almost always,3,4,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,4,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,7,4.3,Occasionally,2,1,Rarely,1,72.65,Moderate,85.77,Moderate
+Female,IT Systems Administration,4,4.1,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,5,3.9,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,9,4.5,Occasionally,2,5,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Physical Engineering,8,3.7,Almost always,3,2,Almost always,3,69.68,Low,82.49,Low
+Male,IT Systems Administration,6,4,Almost always,3,3,Rarely,1,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,7,3.3,Almost always,3,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,6,3.9,Always,4,5,Always,4,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,5,4,Always,4,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,7,4.2,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,6,4,Occasionally,2,5,Always,4,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,7,3.6,Almost always,3,6,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,5,4.4,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,8,3.6,Almost always,3,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,9,4.3,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,8,4.3,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Physical Engineering,5,4,Almost always,3,4,Almost always,3,69.68,Low,82.49,Low
+Male,Civil Engineering,11,4.3,Occasionally,2,1,Occasionally,2,72.65,Moderate,85.77,Moderate
+Female,Electrical Engineering,8,4.4,Almost always,3,5,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,10,3.7,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,11,4,Occasionally,2,3,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,IT Systems Administration,10,3.8,Always,4,7,Always,4,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,10,3.5,Almost always,3,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,7,3.7,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,5,3.7,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,6,4.2,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,8,3.8,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,7,4.1,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Chemical Engineering,10,3.7,Occasionally,2,1,Always,4,66.36,Low,82.05,Low
+Male,Chemical Engineering,11,3.1,Almost always,3,3,Occasionally,2,66.36,Low,82.05,Low
+Male,Chemical Engineering,12,4,Occasionally,2,4,Always,4,66.36,Low,82.05,Low
+Male,Industrial Engineering,5,4,Almost always,3,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,3,3.2,Never,0,4,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,10,3.9,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Chemical Engineering,8,3.5,Rarely,1,4,Occasionally,2,66.36,Low,82.05,Low
+Female,Chemical Engineering,6,3.5,Occasionally,2,1,Occasionally,2,66.36,Low,82.05,Low
+Female,Chemical Engineering,7,3.6,Occasionally,2,3,Occasionally,2,66.36,Low,82.05,Low
+Female,Chemical Engineering,6,3.8,Always,4,2,Rarely,1,66.36,Low,82.05,Low
+Female,Chemical Engineering,5,3.8,Occasionally,2,1,Rarely,1,66.36,Low,82.05,Low
+Female,Chemical Engineering,6,4,Occasionally,2,2,Always,4,66.36,Low,82.05,Low
+Female,Chemical Engineering,5,4.1,Always,4,1,Almost always,3,66.36,Low,82.05,Low
+Female,Chemical Engineering,5,4.1,Occasionally,2,2,Almost always,3,66.36,Low,82.05,Low
+Male,Chemical Engineering,7,3.9,Almost always,3,3,Occasionally,2,66.36,Low,82.05,Low
+Male,Chemical Engineering,5,4.3,Almost always,3,2,Almost always,3,66.36,Low,82.05,Low
+Male,Chemical Engineering,7,3.4,Almost always,3,2,Almost always,3,66.36,Low,82.05,Low
+Male,Chemical Engineering,9,3.7,Almost always,3,2,Almost always,3,66.36,Low,82.05,Low
+Male,Chemical Engineering,7,3.8,Occasionally,2,8,Always,4,66.36,Low,82.05,Low
+Female,Chemical Engineering,4,4,Almost always,3,2,Almost always,3,66.36,Low,82.05,Low
+Male,Electronic Engineering,2,3.5,Rarely,1,2,Rarely,1,79.1,Moderate,87.57,Moderate
+Female,Chemical Engineering,3,4,Almost always,3,4,Occasionally,2,66.36,Low,82.05,Low
+Male,Electronic Engineering,4,3.8,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Chemical Engineering,2,3.6,Almost always,3,2,Almost always,3,66.36,Low,82.05,Low
+Male,Civil Engineering,2,3.7,Occasionally,2,3,Always,4,72.65,Moderate,85.77,Moderate
+Male,Electronic Engineering,3,3.5,Almost always,3,3,Rarely,1,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,2,3.3,Always,4,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,2,3.6,Occasionally,2,4,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Business Administration,2,3.1,Occasionally,2,2,Occasionally,2,59.84,Low,79.36,Low
+Female,Architecture,5,3.6,Always,4,2,Always,4,85.74,High,87.69,High
+Female,Architecture,5,3.5,Almost always,3,1,Rarely,1,85.74,High,87.69,High
+Female,Architecture,4,4,Rarely,1,3,Occasionally,2,85.74,High,87.69,High
+Female,Architecture,10,4,Almost always,3,2,Almost always,3,85.74,High,87.69,High
+Female,Architecture,5,4.2,Almost always,3,1,Almost always,3,85.74,High,87.69,High
+Male,Architecture,5,4.2,Rarely,1,1,Almost always,3,85.74,High,87.69,High
+Female,Architecture,4,4.4,Occasionally,2,4,Almost always,3,85.74,High,87.69,High
+Female,Electrical Engineering,7,3.6,Almost always,3,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,5,3.9,Almost always,3,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,8,4,Almost always,3,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,3,4,Occasionally,2,3,Always,4,79.1,Moderate,87.57,Moderate
+Male,Business Administration,5,4,Occasionally,2,4,Almost always,3,59.84,Low,79.36,Low
+Male,Electrical Engineering,6,3.2,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,8,4.2,Occasionally,2,3,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,8,3.9,Occasionally,2,4,Almost always,3,59.84,Low,79.36,Low
+Male,Chemical Engineering,3,3.9,Almost always,3,2,Always,4,66.36,Low,82.05,Low
+Male,Business Administration,8,4.1,Rarely,1,1,Almost always,3,59.84,Low,79.36,Low
+Male,Industrial Engineering,6,3.5,Almost always,3,4,Always,4,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,5,4.1,Almost always,3,3,Always,4,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,9,3.8,Almost always,3,4,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,6,3.6,Occasionally,2,8,Almost always,3,59.84,Low,79.36,Low
+Male,Business Administration,5,4.3,Always,4,7,Always,4,59.84,Low,79.36,Low
+Male,Electrical Engineering,2,4.5,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,3,3.4,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,5,3.8,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Electronic Engineering,2,4,Rarely,1,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,2,4.7,Always,4,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,3,3.4,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,3.7,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,5,3.5,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,3.7,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,2,4.4,Almost always,3,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,3,3.6,Always,4,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,3.7,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,4,Almost always,3,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,3,3.7,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,3,4.3,Almost always,3,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,3.7,Occasionally,2,4,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,3,3.6,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,3,3.3,Rarely,1,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,3.3,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,2,3.8,Rarely,1,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,5,3.7,Occasionally,2,5,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,5,3.6,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,10,3.2,Almost always,3,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Business Administration,10,4,Occasionally,2,1,Almost always,3,59.84,Low,79.36,Low
+Male,Industrial Engineering,7,3.6,Almost always,3,5,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,9,4,Always,4,4,Occasionally,2,59.84,Low,79.36,Low
+Female,Business Administration,9,3.4,Occasionally,2,2,Always,4,59.84,Low,79.36,Low
+Male,Business Administration,10,4.1,Rarely,1,2,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,12,3.6,Almost always,3,2,Almost always,3,59.84,Low,79.36,Low
+Female,Industrial Engineering,6,3.9,Always,4,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Business Administration,4,4,Occasionally,2,2,Always,4,59.84,Low,79.36,Low
+Female,Business Administration,6,4.1,Occasionally,2,3,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,5,4,Occasionally,2,2,Always,4,59.84,Low,79.36,Low
+Male,Industrial Engineering,11,3.3,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,6,4.2,Almost always,3,3,Almost always,3,59.84,Low,79.36,Low
+Male,Business Administration,10,3.9,Occasionally,2,4,Occasionally,2,59.84,Low,79.36,Low
+Female,Industrial Engineering,7,3.9,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Business Administration,5,3.6,Almost always,3,3,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,10,3.8,Rarely,1,2,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,10,3.9,Occasionally,2,2,Occasionally,2,59.84,Low,79.36,Low
+Female,Business Administration,6,4.2,Almost always,3,3,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,5,4.4,Rarely,1,3,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,5,4.1,Occasionally,2,2,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,5,4,Occasionally,2,3,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,7,3.8,Occasionally,2,2,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,5,4.3,Occasionally,2,2,Always,4,59.84,Low,79.36,Low
+Male,Business Administration,8,4.1,Almost always,3,4,Almost always,3,59.84,Low,79.36,Low
+Male,Biological Engineering,3,3.6,Rarely,1,3,Occasionally,2,81.81,High,91.74,High
+Male,Biological Engineering,3,3.6,Occasionally,2,6,Always,4,81.81,High,91.74,High
+Female,Biological Engineering,3,3.6,Rarely,1,3,Occasionally,2,81.81,High,91.74,High
+Female,Biological Engineering,3,3.5,Occasionally,2,2,Almost always,3,81.81,High,91.74,High
+Female,Biological Engineering,3,3.8,Rarely,1,2,Almost always,3,81.81,High,91.74,High
+Female,Biological Engineering,3,3.9,Almost always,3,3,Almost always,3,81.81,High,91.74,High
+Male,Industrial Engineering,4,4.3,Rarely,1,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,5,4.3,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,7,3.6,Almost always,3,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,5,4.1,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,9,3.9,Almost always,3,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,5,4.5,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,10,4.4,Occasionally,2,3,Rarely,1,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,6,3.7,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,8,4,Occasionally,2,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,Architecture,4,4,Occasionally,2,1,Occasionally,2,85.74,High,87.69,High
+Male,Architecture,7,3.8,Occasionally,2,1,Rarely,1,85.74,High,87.69,High
+Male,Architecture,4,4.1,Occasionally,2,3,Occasionally,2,85.74,High,87.69,High
+Female,Architecture,8,4.3,Occasionally,2,1,Almost always,3,85.74,High,87.69,High
+Male,Architecture,7,4,Rarely,1,2,Almost always,3,85.74,High,87.69,High
+Female,Architecture,7,4.2,Rarely,1,3,Almost always,3,85.74,High,87.69,High
+Female,Architecture,4,3.8,Occasionally,2,2,Almost always,3,85.74,High,87.69,High
+Female,Architecture,9,3.8,Occasionally,2,3,Occasionally,2,85.74,High,87.69,High
+Female,Architecture,3,4.3,Occasionally,2,3,Occasionally,2,85.74,High,87.69,High
+Female,Architecture,7,4.5,Rarely,1,2,Almost always,3,85.74,High,87.69,High
+Female,Architecture,2,4.3,Occasionally,2,3,Occasionally,2,85.74,High,87.69,High
+Female,Architecture,2,4.2,Occasionally,2,3,Occasionally,2,85.74,High,87.69,High
+Female,Architecture,9,4,Almost always,3,2,Rarely,1,85.74,High,87.69,High
+Male,Architecture,5,4.4,Occasionally,2,5,Almost always,3,85.74,High,87.69,High
+Male,Architecture,8,4.2,Occasionally,2,1,Almost always,3,85.74,High,87.69,High
+Female,Architecture,5,3.8,Almost always,3,3,Almost always,3,85.74,High,87.69,High
+Male,Architecture,6,3.9,Occasionally,2,4,Occasionally,2,85.74,High,87.69,High
+Male,Architecture,7,4.1,Almost always,3,1,Always,4,85.74,High,87.69,High
+Female,Architecture,3,3.9,Almost always,3,2,Rarely,1,85.74,High,87.69,High
+Female,Architecture,5,4.1,Almost always,3,2,Almost always,3,85.74,High,87.69,High
+Female,Architecture,7,4.1,Always,4,2,Almost always,3,85.74,High,87.69,High
+Female,Architecture,7,4.4,Occasionally,2,3,Almost always,3,85.74,High,87.69,High
+Male,Architecture,8,4,Occasionally,2,3,Almost always,3,85.74,High,87.69,High
+Male,Architecture,4,3.7,Almost always,3,4,Always,4,85.74,High,87.69,High
+Female,Architecture,6,4.4,Rarely,1,3,Rarely,1,85.74,High,87.69,High
+Male,Architecture,6,3.9,Always,4,2,Occasionally,2,85.74,High,87.69,High
+Female,Architecture,4,3.9,Occasionally,2,1,Almost always,3,85.74,High,87.69,High
+Female,Architecture,5,4.5,Occasionally,2,1,Almost always,3,85.74,High,87.69,High
+Male,Business Administration,3,4.3,Rarely,1,2,Always,4,59.84,Low,79.36,Low
+Female,Business Administration,3,4.3,Occasionally,2,2,Almost always,3,59.84,Low,79.36,Low
+Male,Business Administration,3,4.3,Almost always,3,1,Always,4,59.84,Low,79.36,Low
+Male,Business Administration,5,3.4,Occasionally,2,3,Almost always,3,59.84,Low,79.36,Low
+Female,Cultural and Communicative Management,5,4,Occasionally,2,3,Almost always,3,80.16,High,83.99,Low
+Female,IT Systems Administration,10,3.8,Almost always,3,4,Always,4,79.1,Moderate,87.57,Moderate
+Male,Business Administration,8,4,Almost always,3,2,Almost always,3,59.84,Low,79.36,Low
+Female,IT Systems Administration,5,4.1,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,IT Systems Administration,6,4,Almost always,3,2,Rarely,1,79.1,Moderate,87.57,Moderate
+Male,Business Administration,6,3.6,Occasionally,2,3,Occasionally,2,59.84,Low,79.36,Low
+Female,Business Administration,2,3.5,Almost always,3,2,Almost always,3,59.84,Low,79.36,Low
+Male,Cultural and Communicative Management,9,4.2,Occasionally,2,1,Occasionally,2,80.16,High,83.99,Low
+Male,Business Administration,9,3.6,Occasionally,2,1,Rarely,1,59.84,Low,79.36,Low
+Male,IT Systems Administration,5,4.2,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Cultural and Communicative Management,3,3.6,Occasionally,2,1,Occasionally,2,80.16,High,83.99,Low
+Male,Cultural and Communicative Management,3,4.1,Occasionally,2,3,Rarely,1,80.16,High,83.99,Low
+Female,Cultural and Communicative Management,3,3.9,Occasionally,2,1,Almost always,3,80.16,High,83.99,Low
+Male,Architecture,7,4,Rarely,1,2,Occasionally,2,85.74,High,87.69,High
+Male,Architecture,5,3.8,Occasionally,2,1,Occasionally,2,85.74,High,87.69,High
+Male,Cultural and Communicative Management,2,4,Rarely,1,1,Occasionally,2,80.16,High,83.99,Low
+Female,Cultural and Communicative Management,5,3.7,Occasionally,2,2,Occasionally,2,80.16,High,83.99,Low
+Female,Architecture,9,4.2,Occasionally,2,3,Always,4,85.74,High,87.69,High
+Female,Business Administration,10,3.8,Always,4,4,Always,4,59.84,Low,79.36,Low
+Male,Business Administration,3,3.3,Occasionally,2,2,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,8,3.1,Almost always,3,4,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,1,4.2,Occasionally,2,3,Almost always,3,59.84,Low,79.36,Low
+Male,Industrial Engineering,6,4.1,Occasionally,2,5,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Business Administration,4,3.8,Occasionally,2,1,Almost always,3,59.84,Low,79.36,Low
+Male,Business Administration,3,3.2,Rarely,1,3,Occasionally,2,59.84,Low,79.36,Low
+Female,Business Administration,7,4,Almost always,3,4,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,8,3.6,Almost always,3,3,Rarely,1,59.84,Low,79.36,Low
+Male,Business Administration,5,3.7,Occasionally,2,2,Almost always,3,59.84,Low,79.36,Low
+Female,Industrial Engineering,6,3.8,Rarely,1,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,5,4,Almost always,3,1,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,3,3.6,Almost always,3,2,Rarely,1,59.84,Low,79.36,Low
+Female,Business Administration,6,3.5,Almost always,3,2,Always,4,59.84,Low,79.36,Low
+Female,Business Administration,8,3.8,Occasionally,2,1,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,7,3.6,Almost always,3,3,Occasionally,2,59.84,Low,79.36,Low
+Female,Business Administration,3,4.2,Almost always,3,1,Occasionally,2,59.84,Low,79.36,Low
+Female,Statistics,3,3.7,Always,4,1,Always,4,78.53,Moderate,86.89,Moderate
+Female,Business Administration,10,3.7,Occasionally,2,2,Almost always,3,59.84,Low,79.36,Low
+Female,Business Administration,5,4,Almost always,3,5,Almost always,3,59.84,Low,79.36,Low
+Male,Business Administration,9,3.8,Almost always,3,2,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,8,3.9,Occasionally,2,3,Almost always,3,59.84,Low,79.36,Low
+Female,IT Systems Administration,11,4,Almost always,3,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,8,4.2,Almost always,3,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,8,3.9,Rarely,1,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Architecture,4,4.3,Occasionally,2,3,Rarely,1,85.74,High,87.69,High
+Male,Physical Engineering,9,3.7,Rarely,1,4,Rarely,1,69.68,Low,82.49,Low
+Male,Civil Engineering,8,3.2,Almost always,3,3,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Industrial Engineering,11,3.7,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Architecture,8,4.4,Occasionally,2,3,Always,4,85.74,High,87.69,High
+Male,Electrical Engineering,3,3.3,Occasionally,2,5,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,10,3.7,Occasionally,2,2,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Business Administration,7,3.4,Occasionally,2,3,Almost always,3,59.84,Low,79.36,Low
+Male,IT Systems Administration,8,4.4,Rarely,1,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Business Administration,5,3.8,Almost always,3,1,Always,4,59.84,Low,79.36,Low
+Female,IT Systems Administration,7,3.8,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Physical Engineering,5,3.8,Rarely,1,5,Always,4,69.68,Low,82.49,Low
+Male,Electrical Engineering,1,3.6,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,2,3.8,Rarely,1,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,3.7,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,6,4.1,Occasionally,2,4,Occasionally,2,59.84,Low,79.36,Low
+Female,Chemical Engineering,7,3.4,Occasionally,2,2,Occasionally,2,66.36,Low,82.05,Low
+Male,IT Systems Administration,10,3.8,Always,4,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,5,4.1,Almost always,3,5,Almost always,3,59.84,Low,79.36,Low
+Male,Industrial Engineering,6,3.4,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,3,4.2,Almost always,3,3,Rarely,1,79.1,Moderate,87.57,Moderate
+Female,Architecture,7,4.3,Occasionally,2,5,Almost always,3,85.74,High,87.69,High
+Female,Industrial Engineering,5,4.0,Occasionally,2,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,5,4.1,Occasionally,2,5,Almost always,3,59.84,Low,79.36,Low
+Female,IT Systems Administration,4,4.1,Rarely,1,2,Rarely,1,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,6,3.4,Rarely,1,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,9,3.9,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Female,Physical Engineering,8,3.6,Rarely,1,4,Always,4,69.68,Low,82.49,Low
+Male,Business Administration,6,3.8,Occasionally,2,3,Occasionally,2,59.84,Low,79.36,Low
+Female,Chemical Engineering,5,3.9,Occasionally,2,2,Always,4,66.36,Low,82.05,Low
+Female,Business Administration,10,3.8,Always,4,1,Occasionally,2,59.84,Low,79.36,Low
+Male,Business Administration,5,4.3,Almost always,3,3,Occasionally,2,59.84,Low,79.36,Low
+Female,Electronic Engineering,2,4.0,Almost always,3,1,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Mathematics,6,3.8,Occasionally,2,3,Almost always,3,71.94,Low,84.66,Low
+Male,Industrial Engineering,7,3.7,Almost always,3,4,Always,4,79.1,Moderate,87.57,Moderate
+Female,Architecture,4,4.6,Occasionally,2,4,Always,4,85.74,High,87.69,High
+Female,Architecture,3,4.2,Almost always,3,3,Almost always,3,85.74,High,87.69,High
+Female,Chemical Engineering,5,4.5,Occasionally,2,3,Occasionally,2,66.36,Low,82.05,Low
+Male,Industrial Engineering,11,3.2,Occasionally,2,2,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Physical Engineering,6,4.2,Always,4,1,Occasionally,2,69.68,Low,82.49,Low
+Female,Architecture,3,4.0,Occasionally,2,1,Rarely,1,85.74,High,87.69,High
+Male,Cultural and Communicative Management,3,3.7,Occasionally,2,2,Always,4,80.16,High,83.99,Low
+Female,Statistics,2,4.0,Rarely,1,6,Occasionally,2,78.53,Moderate,86.89,Moderate
+Male,Electrical Engineering,10,3.7,Almost always,3,3,Always,4,79.1,Moderate,87.57,Moderate
+Male,Mathematics,6,4.1,Always,4,3,Always,4,71.94,Low,84.66,Low
+Female,Industrial Engineering,6,3.7,Almost always,3,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,7,3.8,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Architecture,7,4.2,Occasionally,2,2,Almost always,3,85.74,High,87.69,High
+Female,Chemical Engineering,5,3.5,Rarely,1,3,Rarely,1,66.36,Low,82.05,Low
+Male,Electrical Engineering,3,3.3,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Business Administration,5,3.8,Rarely,1,4,Almost always,3,59.84,Low,79.36,Low
+Female,Industrial Engineering,6,4.6,Always,4,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Biological Engineering,3,3.8,Occasionally,2,3,Rarely,1,81.81,High,91.74,High
+Male,Industrial Engineering,8,4.1,Almost always,3,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,6,3.6,Occasionally,2,3,Almost always,3,59.84,Low,79.36,Low
+Male,Physical Engineering,7,4.2,Almost always,3,6,Always,4,69.68,Low,82.49,Low
+Female,Civil Engineering,5,4.1,Always,4,1,Rarely,1,72.65,Moderate,85.77,Moderate
+Male,Computer Science,2,4.3,Rarely,1,3,Almost always,3,72.6,Moderate,83.58,Low
+Female,Electrical Engineering,2,3.3,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,3,3.8,Almost always,3,2,Almost always,3,59.84,Low,79.36,Low
+Male,Architecture,9,4.5,Almost always,3,3,Occasionally,2,85.74,High,87.69,High
+Female,Business Administration,5,4.0,Rarely,1,1,Rarely,1,59.84,Low,79.36,Low
+Male,Electronic Engineering,3,3.9,Almost always,3,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Biological Engineering,2,3.6,Rarely,1,2,Always,4,81.81,High,91.74,High
+Male,IT Systems Administration,5,4.3,Occasionally,2,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,9,3.8,Always,4,1,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Chemical Engineering,5,4.3,Almost always,3,2,Almost always,3,66.36,Low,82.05,Low
+Male,Physical Engineering,10,4.1,Occasionally,2,2,Almost always,3,69.68,Low,82.49,Low
+Female,Architecture,3,4.3,Occasionally,2,2,Always,4,85.74,High,87.69,High
+Female,Statistics,4,4.2,Almost always,3,11,Almost always,3,78.53,Moderate,86.89,Moderate
+Male,Civil Engineering,4,4.4,Rarely,1,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Industrial Engineering,6,4.2,Always,4,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Architecture,7,4.1,Almost always,3,2,Occasionally,2,85.74,High,87.69,High
+Male,Business Administration,9,4.0,Almost always,3,2,Almost always,3,59.84,Low,79.36,Low
+Male,Electronic Engineering,11,3.8,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Civil Engineering,3,3.9,Occasionally,2,4,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Business Administration,5,3.5,Occasionally,2,1,Rarely,1,59.84,Low,79.36,Low
+Male,Business Administration,5,3.9,Occasionally,2,1,Almost always,3,59.84,Low,79.36,Low
+Male,Cultural and Communicative Management,3,3.6,Occasionally,2,3,Always,4,80.16,High,83.99,Low
+Male,Civil Engineering,12,4.0,Occasionally,2,4,Always,4,72.65,Moderate,85.77,Moderate
+Male,Electronic Engineering,7,4.3,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Physical Engineering,8,3.9,Rarely,1,3,Occasionally,2,69.68,Low,82.49,Low
+Male,Business Administration,10,4.0,Almost always,3,7,Always,4,59.84,Low,79.36,Low
+Female,Civil Engineering,4,4.5,Occasionally,2,8,Almost always,3,72.65,Moderate,85.77,Moderate
+Female,Electrical Engineering,2,3.3,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Chemical Engineering,7,3.5,Always,4,5,Almost always,3,66.36,Low,82.05,Low
+Male,Physical Engineering,5,3.9,Almost always,3,2,Occasionally,2,69.68,Low,82.49,Low
+Male,Physical Engineering,10,3.9,Occasionally,2,4,Almost always,3,69.68,Low,82.49,Low
+Male,Cultural and Communicative Management,2,3.5,Almost always,3,3,Almost always,3,80.16,High,83.99,Low
+Male,Cultural and Communicative Management,7,3.5,Almost always,3,1,Never,0,80.16,High,83.99,Low
+Male,Business Administration,6,3.4,Always,4,1,Almost always,3,59.84,Low,79.36,Low
+Male,Electrical Engineering,2,4.1,Always,4,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,Mathematics,7,4.3,Occasionally,2,3,Almost always,3,71.94,Low,84.66,Low
+Male,Electronic Engineering,3,4.0,Rarely,1,4,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Business Administration,11,3.8,Occasionally,2,4,Always,4,59.84,Low,79.36,Low
+Female,Business Administration,3,4.2,Always,4,1,Almost always,3,59.84,Low,79.36,Low
+Male,Chemical Engineering,5,4.4,Occasionally,2,1,Rarely,1,66.36,Low,82.05,Low
+Female,Electronic Engineering,3,3.9,Almost always,3,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,9,3.9,Almost always,3,1,Almost always,3,59.84,Low,79.36,Low
+Female,Architecture,6,4.7,Rarely,1,1,Always,4,85.74,High,87.69,High
+Male,Business Administration,10,3.7,Occasionally,2,1,Almost always,3,59.84,Low,79.36,Low
+Male,Electrical Engineering,6,3.5,Always,4,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Business Administration,3,3.6,Almost always,3,3,Occasionally,2,59.84,Low,79.36,Low
+Female,IT Systems Administration,3,3.9,Rarely,1,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,Mathematics,4,4.3,Almost always,3,1,Never,0,71.94,Low,84.66,Low
+Male,IT Systems Administration,5,4.4,Never,0,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,6,3.9,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Physical Engineering,9,4.3,Rarely,1,2,Almost always,3,69.68,Low,82.49,Low
+Female,Industrial Engineering,7,4.0,Almost always,3,3,Rarely,1,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,4,3.9,Rarely,1,3,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Architecture,10,4.5,Occasionally,2,1,Almost always,3,85.74,High,87.69,High
+Male,Chemical Engineering,2,3.6,Almost always,3,4,Almost always,3,66.36,Low,82.05,Low
+Female,Civil Engineering,6,3.8,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Female,Architecture,7,4.4,Rarely,1,4,Almost always,3,85.74,High,87.69,High
+Male,Electrical Engineering,5,3.9,Occasionally,2,3,Rarely,1,79.1,Moderate,87.57,Moderate
+Male,Business Administration,6,3.7,Almost always,3,3,Occasionally,2,59.84,Low,79.36,Low
+Female,Architecture,3,3.9,Almost always,3,2,Almost always,3,85.74,High,87.69,High
+Male,Civil Engineering,6,3.8,Almost always,3,4,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Chemical Engineering,10,3.8,Occasionally,2,2,Almost always,3,66.36,Low,82.05,Low
+Male,Industrial Engineering,6,3.9,Almost always,3,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,IT Systems Administration,9,4.2,Occasionally,2,1,Always,4,79.1,Moderate,87.57,Moderate
+Male,Electrical Engineering,2,4.5,Almost always,3,1,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,9,3.7,Occasionally,2,2,Almost always,3,72.65,Moderate,85.77,Moderate
+Male,Civil Engineering,4,4.6,Occasionally,2,5,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Electrical Engineering,3,3.2,Rarely,1,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Physical Engineering,9,3.9,Occasionally,2,4,Almost always,3,69.68,Low,82.49,Low
+Female,Architecture,7,4.4,Occasionally,2,3,Occasionally,2,85.74,High,87.69,High
+Female,Chemical Engineering,4,4.1,Occasionally,2,4,Occasionally,2,66.36,Low,82.05,Low
+Male,Industrial Engineering,5,4.3,Occasionally,2,1,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Industrial Engineering,6,3.7,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Male,Architecture,7,4.1,Occasionally,2,3,Rarely,1,85.74,High,87.69,High
+Male,Civil Engineering,5,3.8,Occasionally,2,3,Occasionally,2,72.65,Moderate,85.77,Moderate
+Female,Electrical Engineering,5,3.8,Rarely,1,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,Physical Engineering,11,3.8,Always,4,2,Almost always,3,69.68,Low,82.49,Low
+Male,Civil Engineering,12,3.9,Occasionally,2,4,Always,4,72.65,Moderate,85.77,Moderate
+Female,Chemical Engineering,6,4.1,Rarely,1,2,Almost always,3,66.36,Low,82.05,Low
+Female,Architecture,6,4.4,Always,4,2,Almost always,3,85.74,High,87.69,High
+Male,Business Administration,4,3.8,Occasionally,2,2,Always,4,59.84,Low,79.36,Low
+Male,Electrical Engineering,7,3.8,Rarely,1,2,Rarely,1,79.1,Moderate,87.57,Moderate
+Male,Civil Engineering,10,3.9,Almost always,3,8,Almost always,3,72.65,Moderate,85.77,Moderate
+Female,Business Administration,3,4.3,Almost always,3,3,Occasionally,2,59.84,Low,79.36,Low
+Male,IT Systems Administration,7,4.0,Rarely,1,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,Electronic Engineering,2,3.8,Occasionally,2,3,Occasionally,2,79.1,Moderate,87.57,Moderate
+Male,Industrial Engineering,7,4.3,Occasionally,2,2,Always,4,79.1,Moderate,87.57,Moderate
+Male,Business Administration,3,4.2,Always,4,2,Almost always,3,59.84,Low,79.36,Low
+Female,Civil Engineering,3,4.1,Almost always,3,4,Occasionally,2,72.65,Moderate,85.77,Moderate
+Male,Industrial Engineering,5,4.0,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Electrical Engineering,4,3.9,Rarely,1,4,Always,4,79.1,Moderate,87.57,Moderate
+Male,Mathematics,9,4.1,Occasionally,2,1,Rarely,1,71.94,Low,84.66,Low
+Female,IT Systems Administration,5,3.6,Occasionally,2,5,Always,4,79.1,Moderate,87.57,Moderate
+Female,Architecture,8,4.4,Occasionally,2,3,Almost always,3,85.74,High,87.69,High
+Male,Electrical Engineering,2,3.5,Occasionally,2,2,Almost always,3,79.1,Moderate,87.57,Moderate
+Female,Electronic Engineering,11,4.1,Rarely,1,4,Occasionally,2,79.1,Moderate,87.57,Moderate
+Female,Mathematics,6,4.1,Rarely,1,4,Rarely,1,71.94,Low,84.66,Low
+Female,Chemical Engineering,4,3.2,Occasionally,2,1,Rarely,1,66.36,Low,82.05,Low
+Male,Mathematics,8,4.1,Almost always,3,2,Almost always,3,71.94,Low,84.66,Low
+Female,Architecture,2,4.1,Occasionally,2,1,Occasionally,2,85.74,High,87.69,High
+Female,IT Systems Administration,7,3.8,Occasionally,2,0,Never,0,79.1,Moderate,87.57,Moderate
+Male,Business Administration,6,3.3,Almost always,3,2,Always,4,59.84,Low,79.36,Low
+Male,Architecture,4,3.9,Rarely,1,3,Occasionally,2,85.74,High,87.69,High
+Male,Business Administration,4,3.6,Occasionally,2,5,Almost always,3,59.84,Low,79.36,Low
+Female,Industrial Engineering,6,4.1,Almost always,3,4,Almost always,3,79.1,Moderate,87.57,Moderate
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
