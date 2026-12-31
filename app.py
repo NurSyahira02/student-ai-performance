@@ -353,7 +353,7 @@ with tab2:
                 x="ai_use_frequency_for_study",
                 y="avg_gpa",
                 text_auto=".2f",
-                title="Average GPA by AI Study Frequency (Zoomed: 3.5–4.15)",
+                title="Average GPA by AI Study Frequency",
                 labels={
                     "ai_use_frequency_for_study": "AI Use Frequency for Study",
                     "avg_gpa": "Average GPA"
@@ -362,7 +362,8 @@ with tab2:
             )
             fig_ai_bar.update_traces(
                 marker_color="#42A5F5",
-                textposition="outside",
+                textposition="inside",
+                textfont_color="white",
                 hovertemplate=(
                     "<b>%{x}</b><br>"
                     "Average GPA: %{y:.2f}<br>"
