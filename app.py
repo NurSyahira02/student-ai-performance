@@ -33,8 +33,10 @@ selected_programs = st.sidebar.multiselect(
 )
 
 genders = sorted(df["gender"].dropna().astype(str).unique())
-selected_genders = st.sidebar.multiselect(
-    "Gender", options=genders, default=[], placeholder="All genders"
+selected_gender = st.sidebar.radio(
+    "Gender",
+    options=["All"] + genders,
+    horizontal=True
 )
 
 tiers = ["Low", "Moderate", "High"]
@@ -46,8 +48,8 @@ selected_tiers = st.sidebar.multiselect(
 filtered_df = df.copy()
 if selected_programs:
     filtered_df = filtered_df[filtered_df["academic_program"].isin(selected_programs)]
-if selected_genders:
-    filtered_df = filtered_df[filtered_df["gender"].isin(selected_genders)]
+if selected_gender != "All":
+    filtered_df = filtered_df[filtered_df["gender"] == selected_gender]
 if selected_tiers:
     filtered_df = filtered_df[filtered_df["pass_rate_tier"].isin(selected_tiers)]
 
