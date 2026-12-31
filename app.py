@@ -71,16 +71,36 @@ with tab1:
     if filtered_df.empty:
         st.warning("No data matches the current filters. Please select at least one option in the sidebar.")
     else:
-        # --- KPI Cards ---
+       # --- KPI Cards ---
         col1, col2, col3, col4 = st.columns(4)
         with col1:
-            st.metric("Total Students", f"{len(filtered_df):,}")
+            st.metric(
+                "Total Students",
+                f"{len(filtered_df):,}",
+                help="Total number of students currently shown based on the selected sidebar filters.",
+                border=True
+            )
         with col2:
-            st.metric("Average GPA", f"{filtered_df['cumulative_gpa_papa'].mean():.2f}")
+            st.metric(
+                "Average GPA",
+                f"{filtered_df['cumulative_gpa_papa'].mean():.2f}",
+                help="Mean cumulative GPA (on a 4.00 scale) across the filtered student cohort.",
+                border=True
+            )
         with col3:
-            st.metric("Avg AI Tools Used", f"{filtered_df['n_ai_tools'].mean():.1f}")
+            st.metric(
+                "Avg AI Tools Used",
+                f"{filtered_df['n_ai_tools'].mean():.1f}",
+                help="Average number of distinct AI tools reported by students for academic work.",
+                border=True
+            )
         with col4:
-            st.metric("Avg Credit Pass Rate", f"{filtered_df['credit_pass_rate'].mean():.1f}%")
+            st.metric(
+                "Avg Credit Pass Rate",
+                f"{filtered_df['credit_pass_rate'].mean():.1f}%",
+                help="Mean program-level credit pass rate (%) associated with the filtered students.",
+                border=True
+            )
 
         st.markdown("---")
 
