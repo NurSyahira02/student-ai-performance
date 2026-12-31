@@ -207,7 +207,23 @@ with tab1:
             )
             fig_tier.update_layout(showlegend=False, height=420)
             st.plotly_chart(fig_tier, use_container_width=True)
+            
+# --- Dynamic Key Insight ---
+        top_prog = filtered_df["academic_program"].value_counts().idxmax()
+        top_prog_count = filtered_df["academic_program"].value_counts().max()
+        top_tier = filtered_df["pass_rate_tier"].value_counts().idxmax()
+        top_tier_pct = (
+            filtered_df["pass_rate_tier"].value_counts().max() / len(filtered_df) * 100
+        )
 
+        st.info(
+            f"**Key Insight:** Within the current selection ({len(filtered_df):,} students), "
+            f"**{top_prog}** has the largest representation ({top_prog_count} students). "
+            f"Overall, the majority of students fall into the **{top_tier}** pass-rate tier "
+            f"({top_tier_pct:.1f}%), with an average GPA of **{filtered_df['cumulative_gpa_papa'].mean():.2f}** "
+            f"and **{filtered_df['n_ai_tools'].mean():.1f}** AI tools used per student."
+        )
+        
         # --- Hidden Raw Data Preview (per lecturer feedback) ---
         with st.expander("View Filtered Dataset"):
             st.dataframe(filtered_df, use_container_width=True)
