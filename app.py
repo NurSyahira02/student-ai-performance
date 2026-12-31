@@ -360,7 +360,7 @@ with tab2:
                 line_dash="dash",
                 line_color="#78909C",
                 annotation_text=f"Cohort Avg: {overall_avg_gpa:.2f}",
-                annotation_position="top right"
+                annotation_position="top left"
             )
             fig_ai_bar.update_layout(
                 yaxis=dict(range=[3.5, 4.15]),
@@ -414,7 +414,7 @@ with tab2:
             line_dash="dash",
             line_color="#78909C",
             annotation_text=f"Cohort Avg: {overall_avg_gpa:.2f}",
-            annotation_position="top right"
+            annotation_position="top left"
         )
         fig_proc.update_layout(
             yaxis=dict(range=[3.5, 4.15]),
@@ -422,15 +422,32 @@ with tab2:
         )
         st.plotly_chart(fig_proc, use_container_width=True)
 
-        # --- Dynamic Key Insight for Tab 2 ---
+        # --- Dynamic Interpretive Key Insight for Tab 2 ---
         corr_ai_gpa = filtered_df["ai_use_score"].corr(filtered_df["cumulative_gpa_papa"])
-        top_proc = proc_summary.loc[proc_summary["student_count"].idxmax(), "procrastination_frequency"]
-        top_proc_pct = proc_summary["student_count"].max() / len(filtered_df) * 100
+        if pd.isna(corr_ai_gpa):
+            corr_desc = "insufficient data to measure"
+        elif abs(corr_ai_gpa) < 0.2:
+            corr_desc = f"**virtually no linear link** (r = {corr_ai_gpa:.2f})"
+        elif abs(corr_ai_gpa) < 0.5:
+            direction = "positive" if corr_ai_gpa > 0 else "negative"
+            corr_desc = f"a **weak-to-moderate {direction} link** (r = {corr_ai_gpa:.2f})"
+        else:
+            direction = "positive" if corr_ai_gpa > 0 else "negative"
+            corr_desc = f"a **strong {direction} link** (r = {corr_ai_gpa:.2f})"
+
+        best_ai = ai_freq_summary.loc[ai_freq_summary["avg_gpa"].idxmax()]
+        worst_ai = ai_freq_summary.loc[ai_freq_summary["avg_gpa"].idxmin()]
+        ai_gap = best_ai["avg_gpa"] - worst_ai["avg_gpa"]
+
+        best_proc = proc_summary.loc[proc_summary["avg_gpa"].idxmax()]
+        worst_proc = proc_summary.loc[proc_summary["avg_gpa"].idxmin()]
 
         st.info(
-            f"**Key Insight:** Among the **{len(filtered_df):,}** selected students, "
-            f"the correlation between AI Usage Score and Cumulative GPA is **{corr_ai_gpa:.2f}**. "
-            f"The most common procrastination habit is **{top_proc}** ({top_proc_pct:.1f}% of students)."
+            f"**Key Takeaway:** Overall, AI usage score shows {corr_desc} with Cumulative GPA—meaning heavier AI use alone doesn't guarantee higher grades. "
+            f"However, usage *pattern* matters: students who use AI **{best_ai['ai_use_frequency_for_study']}** lead with a **{best_ai['avg_gpa']:.2f}** average GPA, "
+            f"**+{ai_gap:.2f}** higher than **{worst_ai['ai_use_frequency_for_study']}** ({worst_ai['avg_gpa']:.2f}). "
+            f"Surprisingly, procrastination doesn't heavily penalize grades here—**{best_proc['procrastination_frequency']}** procrastinators average **{best_proc['avg_gpa']:.2f}**, "
+            f"compared to **{worst_proc['avg_gpa']:.2f}** for **{worst_proc['procrastination_frequency']}**."
         )
 
 with tab3:
