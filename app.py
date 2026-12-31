@@ -17,10 +17,9 @@ def load_data():
 df = load_data()
 
 # --- Title & Intro ---
-st.title("🎓 Student AI Usage, Study Habits & Academic Performance")
-st.markdown(
-    "Exploring the relationship between **AI tool usage**, **procrastination**, "
-    "**individual GPA**, and **program-level institutional benchmarks** across 520 university students."
+st.title("🎓 AI Usage & Academic Performance")
+st.caption(
+    "Analyzing AI tool usage, procrastination, GPA, and program-level benchmarks across 520 university students."
 )
 
 # --- Sidebar Filters ---
