@@ -216,12 +216,46 @@ with tab1:
             filtered_df["pass_rate_tier"].value_counts().max() / len(filtered_df) * 100
         )
 
+        overall_gpa = df["cumulative_gpa_papa"].mean()
+        curr_gpa = filtered_df["cumulative_gpa_papa"].mean()
+        gpa_diff = curr_gpa - overall_gpa
+
+        if abs(gpa_diff) < 0.01:
+            gpa_cmp = "on par with the overall average"
+        elif gpa_diff > 0:
+            gpa_cmp = f"**{gpa_diff:.2f} above** the overall average ({overall_gpa:.2f})"
+        else:
+            gpa_cmp = f"**{abs(gpa_diff):.2f} below** the overall average ({overall_gpa:.2f})"
+
+        # Gender split
+        gender_counts = filtered_df["gender"].value_counts()
+        male_pct = gender_counts.get("Male", 0) / len(filtered_df) * 100
+        female_pct = gender_counts.get("Female", 0) / len(filtered_df) * 100
+
+        # Smart program phrasing (avoids awkward repetition when 1 program is selected)
+        unique_progs = filtered_df["academic_program"].nunique()
+        if unique_progs == 1:
+            only_prog = filtered_df["academic_program"].iloc[0]
+            prog_sentence = f"Focusing solely on **{only_prog}** (**{len(filtered_df):,}** students: {female_pct:.0f}% Female, {male_pct:.0f}% Male)."
+        else:
+            top_prog = filtered_df["academic_program"].value_counts().idxmax()
+            top_prog_count = filtered_df["academic_program"].value_counts().max()
+            prog_sentence = (
+                f"Across **{len(filtered_df):,}** students ({female_pct:.0f}% Female, {male_pct:.0f}% Male), "
+                f"**{top_prog}** has the largest representation ({top_prog_count} students)."
+            )
+
+        # Tier summary
+        top_tier = filtered_df["pass_rate_tier"].value_counts().idxmax()
+        top_tier_pct = (
+            filtered_df["pass_rate_tier"].value_counts().max() / len(filtered_df) * 100
+        )
+
         st.info(
-            f"**Key Insight:** Within the current selection ({len(filtered_df):,} students), "
-            f"**{top_prog}** has the largest representation ({top_prog_count} students). "
-            f"Overall, the majority of students fall into the **{top_tier}** pass-rate tier "
-            f"({top_tier_pct:.1f}%), with an average GPA of **{filtered_df['cumulative_gpa_papa'].mean():.2f}** "
-            f"and **{filtered_df['n_ai_tools'].mean():.1f}** AI tools used per student."
+            f"**Key Insight:** {prog_sentence} "
+            f"The cohort holds an average GPA of **{curr_gpa:.2f}** ({gpa_cmp}) and uses "
+            f"**{filtered_df['n_ai_tools'].mean():.1f}** AI tools per student. "
+            f"Most students (**{top_tier_pct:.1f}%**) fall into the **{top_tier}** pass-rate tier."
         )
         
         # --- Hidden Raw Data Preview (per lecturer feedback) ---
