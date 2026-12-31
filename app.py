@@ -276,16 +276,30 @@ with tab2:
         col_left, col_right = st.columns(2)
 
         with col_left:
-            fig_strip = px.strip(
-                filtered_df,
+            score_tier_summary = (
+                filtered_df.groupby(["ai_use_score", "pass_rate_tier"], as_index=False)
+                .agg(
+                    student_count=("cumulative_gpa_papa", "count"),
+                    male_count=("gender", lambda s: (s == "Male").sum()),
+                    female_count=("gender", lambda s: (s == "Female").sum()),
+                    avg_gpa=("cumulative_gpa_papa", "mean"),
+                    avg_tools=("n_ai_tools", "mean")
+                )
+            )
+
+            fig_bubble = px.scatter(
+                score_tier_summary,
                 x="ai_use_score",
-                y="cumulative_gpa_papa",
+                y="avg_gpa",
+                size="student_count",
+                size_max=45,
                 color="pass_rate_tier",
-                title="AI Usage Score vs. Cumulative GPA",
+                title="Avg GPA by AI Usage Score & Pass Rate Tier (Size = Students)",
                 labels={
                     "ai_use_score": "AI Usage Score (0–4)",
-                    "cumulative_gpa_papa": "Cumulative GPA",
-                    "pass_rate_tier": "Pass Rate Tier"
+                    "avg_gpa": "Average GPA",
+                    "pass_rate_tier": "Pass Rate Tier",
+                    "student_count": "Students"
                 },
                 color_discrete_map={
                     "High": "#2E7D32",
@@ -293,28 +307,30 @@ with tab2:
                     "Low": "#C62828"
                 },
                 custom_data=[
-                    "academic_program",
-                    "gender",
-                    "n_ai_tools",
-                    "procrastination_frequency"
+                    "student_count",
+                    "female_count",
+                    "male_count",
+                    "avg_tools",
+                    "pass_rate_tier"
                 ]
             )
-            fig_strip.update_traces(
-                marker=dict(size=6, opacity=0.75),
+            fig_bubble.update_traces(
+                marker=dict(opacity=0.85, line=dict(width=1, color="white")),
                 hovertemplate=(
-                    "<b>%{customdata[0]}</b> (%{customdata[1]})<br>"
-                    "AI Usage Score: %{x}<br>"
-                    "Cumulative GPA: %{y:.2f}<br>"
-                    "AI Tools Used: %{customdata[2]}<br>"
-                    "Procrastination: %{customdata[3]}"
+                    "<b>AI Usage Score %{x} — %{customdata[4]} Tier</b><br>"
+                    "Students: %{customdata[0]} (Female: %{customdata[1]} | Male: %{customdata[2]})<br>"
+                    "Average GPA: %{y:.2f}<br>"
+                    "Avg AI Tools Used: %{customdata[3]:.1f}"
                     "<extra></extra>"
                 )
             )
-            fig_strip.update_layout(
+            fig_bubble.update_layout(
+                xaxis=dict(tickmode="linear", tick0=0, dtick=1),
+                yaxis=dict(range=[3.4, 4.35]),
                 height=420,
                 legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1)
             )
-            st.plotly_chart(fig_strip, use_container_width=True)
+            st.plotly_chart(fig_bubble, use_container_width=True)
 
         with col_right:
             ai_freq_summary = (
