@@ -88,30 +88,48 @@ with tab1:
         chart_col1, chart_col2 = st.columns([2, 1])
 
         with chart_col1:
-            prog_counts = (
-                filtered_df["academic_program"]
-                .value_counts()
-                .reset_index()
+            prog_gender = (
+                filtered_df.groupby(["academic_program", "gender"])
+                .size()
+                .reset_index(name="student_count")
             )
-            prog_counts.columns = ["academic_program", "student_count"]
+
+            # Calculate totals so bars stay sorted largest-to-smallest
+            prog_order = (
+                prog_gender.groupby("academic_program")["student_count"]
+                .sum()
+                .sort_values(ascending=True)
+                .index.tolist()
+            )
 
             fig_prog = px.bar(
-                prog_counts,
+                prog_gender,
                 x="student_count",
                 y="academic_program",
+                color="gender",
                 orientation="h",
-                title="Student Count by Academic Program",
+                barmode="stack",
+                title="Student Count by Academic Program & Gender",
                 labels={
                     "student_count": "Number of Students",
-                    "academic_program": "Academic Program"
+                    "academic_program": "Academic Program",
+                    "gender": "Gender"
                 },
-                color="student_count",
-                color_continuous_scale="Blues"
+                category_orders={"academic_program": prog_order},
+                color_discrete_map={
+                    "Male": "#1E88E5",
+                    "Female": "#E91E63"
+                }
             )
             fig_prog.update_layout(
-                yaxis={"categoryorder": "total ascending"},
-                coloraxis_showscale=False,
-                height=420
+                height=420,
+                legend=dict(
+                    orientation="h",
+                    yanchor="bottom",
+                    y=1.02,
+                    xanchor="right",
+                    x=1
+                )
             )
             st.plotly_chart(fig_prog, use_container_width=True)
 
