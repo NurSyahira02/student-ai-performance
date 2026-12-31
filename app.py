@@ -153,16 +153,27 @@ with tab1:
             st.plotly_chart(fig_prog, use_container_width=True)
 
         with chart_col2:
-            tier_counts = (
-                filtered_df["pass_rate_tier"]
-                .value_counts()
-                .reindex(["High", "Moderate", "Low"], fill_value=0)
-                .reset_index()
+            tier_summary = (
+                filtered_df.groupby("pass_rate_tier", as_index=False)
+                .agg(
+                    student_count=("cumulative_gpa_papa", "count"),
+                    male_count=("gender", lambda s: (s == "Male").sum()),
+                    female_count=("gender", lambda s: (s == "Female").sum()),
+                    avg_gpa=("cumulative_gpa_papa", "mean"),
+                    avg_pass_rate=("credit_pass_rate", "mean"),
+                    avg_ai_tools=("n_ai_tools", "mean")
+                )
             )
-            tier_counts.columns = ["pass_rate_tier", "student_count"]
+            # Keep logical order: High -> Moderate -> Low
+            tier_summary["pass_rate_tier"] = pd.Categorical(
+                tier_summary["pass_rate_tier"],
+                categories=["High", "Moderate", "Low"],
+                ordered=True
+            )
+            tier_summary = tier_summary.sort_values("pass_rate_tier")
 
             fig_tier = px.pie(
-                tier_counts,
+                tier_summary,
                 names="pass_rate_tier",
                 values="student_count",
                 title="Students by Pass Rate Tier",
@@ -172,9 +183,28 @@ with tab1:
                     "High": "#2E7D32",
                     "Moderate": "#F9A825",
                     "Low": "#C62828"
-                }
+                },
+                custom_data=[
+                    "avg_gpa",
+                    "avg_pass_rate",
+                    "avg_ai_tools",
+                    "female_count",
+                    "male_count"
+                ]
             )
-            fig_tier.update_traces(textposition="inside", textinfo="percent+label")
+            fig_tier.update_traces(
+                textposition="inside",
+                textinfo="percent+label",
+                hovertemplate=(
+                    "<b>%{label} Pass Rate Tier</b><br>"
+                    "Students: %{value} (%{percent})<br>"
+                    "Female: %{customdata[0][3]} | Male: %{customdata[0][4]}<br>"
+                    "Avg GPA: %{customdata[0][0]:.2f}<br>"
+                    "Avg Credit Pass Rate: %{customdata[0][1]:.1f}%<br>"
+                    "Avg AI Tools Used: %{customdata[0][2]:.1f}"
+                    "<extra></extra>"
+                )
+            )
             fig_tier.update_layout(showlegend=False, height=420)
             st.plotly_chart(fig_tier, use_container_width=True)
 
