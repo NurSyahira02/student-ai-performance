@@ -269,19 +269,20 @@ with tab2:
     if filtered_df.empty:
         st.warning("No data matches the current filters. Please select at least one option in the sidebar.")
     else:
-        # --- Top Row: Scatter Plot & AI Frequency Box Plot ---
+        freq_order = ["Never", "Rarely", "Occasionally", "Almost always", "Always"]
+
+        # --- Top Row: Jittered Strip Plot & Ordered AI Frequency Bar Chart ---
         col_left, col_right = st.columns(2)
 
         with col_left:
-            fig_scatter = px.scatter(
+            fig_strip = px.strip(
                 filtered_df,
                 x="ai_use_score",
                 y="cumulative_gpa_papa",
                 color="pass_rate_tier",
-                hover_data=["academic_program", "gender", "n_ai_tools", "procrastination_frequency"],
                 title="AI Usage Score vs. Cumulative GPA",
                 labels={
-                    "ai_use_score": "AI Usage Score",
+                    "ai_use_score": "AI Usage Score (0–4)",
                     "cumulative_gpa_papa": "Cumulative GPA",
                     "pass_rate_tier": "Pass Rate Tier"
                 },
@@ -290,42 +291,136 @@ with tab2:
                     "Moderate": "#F9A825",
                     "Low": "#C62828"
                 },
-                opacity=0.75
+                custom_data=[
+                    "academic_program",
+                    "gender",
+                    "n_ai_tools",
+                    "procrastination_frequency"
+                ]
             )
-            fig_scatter.update_layout(height=420)
-            st.plotly_chart(fig_scatter, use_container_width=True)
+            fig_strip.update_traces(
+                marker=dict(size=6, opacity=0.75),
+                hovertemplate=(
+                    "<b>%{customdata[0]}</b> (%{customdata[1]})<br>"
+                    "AI Usage Score: %{x}<br>"
+                    "Cumulative GPA: %{y:.2f}<br>"
+                    "AI Tools Used: %{customdata[2]}<br>"
+                    "Procrastination: %{customdata[3]}"
+                    "<extra></extra>"
+                )
+            )
+            fig_strip.update_layout(
+                height=420,
+                legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1)
+            )
+            st.plotly_chart(fig_strip, use_container_width=True)
 
         with col_right:
-            fig_ai_box = px.box(
-                filtered_df,
+            ai_freq_summary = (
+                filtered_df.groupby("ai_use_frequency_for_study", as_index=False)
+                .agg(
+                    avg_gpa=("cumulative_gpa_papa", "mean"),
+                    student_count=("cumulative_gpa_papa", "count"),
+                    avg_tools=("n_ai_tools", "mean")
+                )
+            )
+            ai_freq_summary["ai_use_frequency_for_study"] = pd.Categorical(
+                ai_freq_summary["ai_use_frequency_for_study"],
+                categories=freq_order,
+                ordered=True
+            )
+            ai_freq_summary = ai_freq_summary.sort_values("ai_use_frequency_for_study")
+
+            fig_ai_bar = px.bar(
+                ai_freq_summary,
                 x="ai_use_frequency_for_study",
-                y="cumulative_gpa_papa",
-                color="ai_use_frequency_for_study",
-                title="GPA Distribution by AI Study Frequency",
+                y="avg_gpa",
+                text_auto=".2f",
+                color="avg_gpa",
+                color_continuous_scale="Blues",
+                title="Average GPA by AI Study Frequency",
                 labels={
                     "ai_use_frequency_for_study": "AI Use Frequency for Study",
-                    "cumulative_gpa_papa": "Cumulative GPA"
-                }
+                    "avg_gpa": "Average GPA"
+                },
+                custom_data=["student_count", "avg_tools"]
             )
-            fig_ai_box.update_layout(showlegend=False, height=420)
-            st.plotly_chart(fig_ai_box, use_container_width=True)
+            fig_ai_bar.update_traces(
+                textposition="outside",
+                hovertemplate=(
+                    "<b>%{x}</b><br>"
+                    "Average GPA: %{y:.2f}<br>"
+                    "Students: %{customdata[0]}<br>"
+                    "Avg AI Tools Used: %{customdata[1]:.1f}"
+                    "<extra></extra>"
+                )
+            )
+            fig_ai_bar.update_layout(
+                coloraxis_showscale=False,
+                yaxis=dict(range=[0, 4.6]),
+                height=420
+            )
+            st.plotly_chart(fig_ai_bar, use_container_width=True)
 
         st.markdown("---")
 
-        # --- Bottom Row: Procrastination vs GPA Box Plot ---
-        fig_proc_box = px.box(
-            filtered_df,
+        # --- Bottom Row: Procrastination Frequency vs Average GPA (Ordered Bar) ---
+        proc_summary = (
+            filtered_df.groupby("procrastination_frequency", as_index=False)
+            .agg(
+                avg_gpa=("cumulative_gpa_papa", "mean"),
+                student_count=("cumulative_gpa_papa", "count"),
+                avg_ai_score=("ai_use_score", "mean")
+            )
+        )
+        proc_summary["procrastination_frequency"] = pd.Categorical(
+            proc_summary["procrastination_frequency"],
+            categories=freq_order,
+            ordered=True
+        )
+        proc_summary = proc_summary.sort_values("procrastination_frequency")
+
+        fig_proc = px.bar(
+            proc_summary,
             x="procrastination_frequency",
-            y="cumulative_gpa_papa",
-            color="procrastination_frequency",
-            title="GPA Distribution by Procrastination Frequency",
+            y="avg_gpa",
+            text_auto=".2f",
+            color="avg_ai_score",
+            color_continuous_scale="Oranges",
+            title="Average GPA by Procrastination Frequency (colored by Avg AI Usage Score)",
             labels={
                 "procrastination_frequency": "Procrastination Frequency",
-                "cumulative_gpa_papa": "Cumulative GPA"
-            }
+                "avg_gpa": "Average GPA",
+                "avg_ai_score": "Avg AI Score"
+            },
+            custom_data=["student_count", "avg_ai_score"]
         )
-        fig_proc_box.update_layout(showlegend=False, height=400)
-        st.plotly_chart(fig_proc_box, use_container_width=True)
+        fig_proc.update_traces(
+            textposition="outside",
+            hovertemplate=(
+                "<b>%{x}</b><br>"
+                "Average GPA: %{y:.2f}<br>"
+                "Students: %{customdata[0]}<br>"
+                "Avg AI Usage Score: %{customdata[1]:.2f}"
+                "<extra></extra>"
+            )
+        )
+        fig_proc.update_layout(
+            yaxis=dict(range=[0, 4.6]),
+            height=380
+        )
+        st.plotly_chart(fig_proc, use_container_width=True)
+
+        # --- Dynamic Key Insight for Tab 2 ---
+        corr_ai_gpa = filtered_df["ai_use_score"].corr(filtered_df["cumulative_gpa_papa"])
+        top_proc = proc_summary.loc[proc_summary["student_count"].idxmax(), "procrastination_frequency"]
+        top_proc_pct = proc_summary["student_count"].max() / len(filtered_df) * 100
+
+        st.info(
+            f"**Key Insight:** Among the **{len(filtered_df):,}** selected students, "
+            f"the correlation between AI Usage Score and Cumulative GPA is **{corr_ai_gpa:.2f}**. "
+            f"The most common procrastination habit is **{top_proc}** ({top_proc_pct:.1f}% of students)."
+        )
 
 with tab3:
     st.subheader("Institutional Benchmarks & Correlations")
