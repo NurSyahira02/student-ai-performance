@@ -270,6 +270,7 @@ with tab2:
         st.warning("No data matches the current filters. Please select at least one option in the sidebar.")
     else:
         freq_order = ["Never", "Rarely", "Occasionally", "Almost always", "Always"]
+        overall_avg_gpa = filtered_df["cumulative_gpa_papa"].mean()
 
         # --- Top Row: Jittered Strip Plot & Ordered AI Frequency Bar Chart ---
         col_left, col_right = st.columns(2)
@@ -336,9 +337,7 @@ with tab2:
                 x="ai_use_frequency_for_study",
                 y="avg_gpa",
                 text_auto=".2f",
-                color="avg_gpa",
-                color_continuous_scale="Blues",
-                title="Average GPA by AI Study Frequency",
+                title="Average GPA by AI Study Frequency (Zoomed: 3.5–4.15)",
                 labels={
                     "ai_use_frequency_for_study": "AI Use Frequency for Study",
                     "avg_gpa": "Average GPA"
@@ -346,6 +345,7 @@ with tab2:
                 custom_data=["student_count", "avg_tools"]
             )
             fig_ai_bar.update_traces(
+                marker_color="#42A5F5",
                 textposition="outside",
                 hovertemplate=(
                     "<b>%{x}</b><br>"
@@ -355,9 +355,15 @@ with tab2:
                     "<extra></extra>"
                 )
             )
+            fig_ai_bar.add_hline(
+                y=overall_avg_gpa,
+                line_dash="dash",
+                line_color="#78909C",
+                annotation_text=f"Cohort Avg: {overall_avg_gpa:.2f}",
+                annotation_position="top right"
+            )
             fig_ai_bar.update_layout(
-                coloraxis_showscale=False,
-                yaxis=dict(range=[0, 4.6]),
+                yaxis=dict(range=[3.5, 4.15]),
                 height=420
             )
             st.plotly_chart(fig_ai_bar, use_container_width=True)
@@ -385,17 +391,15 @@ with tab2:
             x="procrastination_frequency",
             y="avg_gpa",
             text_auto=".2f",
-            color="avg_ai_score",
-            color_continuous_scale="Oranges",
-            title="Average GPA by Procrastination Frequency (colored by Avg AI Usage Score)",
+            title="Average GPA by Procrastination Frequency (Zoomed: 3.5–4.15)",
             labels={
                 "procrastination_frequency": "Procrastination Frequency",
-                "avg_gpa": "Average GPA",
-                "avg_ai_score": "Avg AI Score"
+                "avg_gpa": "Average GPA"
             },
             custom_data=["student_count", "avg_ai_score"]
         )
         fig_proc.update_traces(
+            marker_color="#FFA726",
             textposition="outside",
             hovertemplate=(
                 "<b>%{x}</b><br>"
@@ -405,9 +409,16 @@ with tab2:
                 "<extra></extra>"
             )
         )
+        fig_proc.add_hline(
+            y=overall_avg_gpa,
+            line_dash="dash",
+            line_color="#78909C",
+            annotation_text=f"Cohort Avg: {overall_avg_gpa:.2f}",
+            annotation_position="top right"
+        )
         fig_proc.update_layout(
-            yaxis=dict(range=[0, 4.6]),
-            height=380
+            yaxis=dict(range=[3.5, 4.15]),
+            height=360
         )
         st.plotly_chart(fig_proc, use_container_width=True)
 
